@@ -1,0 +1,11 @@
+Threat Type,Severity,Trend,Impact Score,Mitigation Priority,Key Statistics
+Ransomware,Critical,Increasing,95,"Privilege escalation monitoring, backup integrity checks","Evolved from encrypt-and-demand to full extortion operations"
+Supply Chain Attacks,Critical,Permanent Shift,98,"CI/CD monitoring, tool integrity validation","96% of codebases rely on open source, trusted tools weaponized (Trivy case)"
+AI Agent Secret Leakage,High,Emerging,85,"Secret-path access monitoring, .env file protection","Autonomous agents auto-read credentials, expose via outputs"
+MCP Tool Poisoning,High,Emerging,80,"Tool metadata validation, self-describing tool inspection","CVE-2025-6514 affected 437K+ environments via malicious tool descriptions"
+Dependency Compromise,High,Increasing,82,"SBOM-aware alerting, runtime component validation","Low-quality AI-generated code entering production at scale"
+Lateral Movement,High,Stable,78,"Network segmentation, anomaly detection","Key indicator for ransomware and APT campaigns"
+Credential Access,Critical,Increasing,92,"MFA enforcement, credential monitoring","Primary attack vector for cloud and SaaS breaches"
+Data Exfiltration,Critical,Increasing,90,"DLP controls, egress monitoring","Pre-encryption staging becoming standard ransomware tactic"
+Privilege Escalation,High,Stable,85,"Least privilege enforcement, privilege monitoring","Critical for ransomware and supply chain attacks"
+Backup Tampering,Critical,Increasing,88,"Backup integrity monitoring, immutable backups","Ransomware operators target backups before encryption"
